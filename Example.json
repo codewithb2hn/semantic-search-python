@@ -1,0 +1,24 @@
+{
+  "query": "money back",
+  "articles": {
+    "Shipping": "Delivery usually takes three to five business days.",
+    "Returns": "Send the item back within 30 days for a refund.",
+    "Billing": "Update your saved payment card in your account."
+  },
+  "keyword": [],
+  "semantic": [
+    [
+      "Returns",
+      0.5689518027971832
+    ],
+    [
+      "Billing",
+      0.5286123416443939
+    ],
+    [
+      "Shipping",
+      0.4084772011241978
+    ]
+  ],
+  "model": "Nomic Embed Text v1.5"
+}
